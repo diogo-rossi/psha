@@ -42,7 +42,7 @@ ou rodar diretamente
 python psha.py
 ```
 
-## On line
+ou acessar on line:
 
 https://simple-psha.streamlit.app/
 
