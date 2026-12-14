@@ -1,0 +1,6 @@
+streamlit
+streamlitrunner
+numpy
+pandas
+scipy
+plotly

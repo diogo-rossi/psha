@@ -1,0 +1,8 @@
+[runner]
+magicEnabled = false
+
+[theme]
+base = "light"
+
+[client]
+toolbarMode = "minimal"
