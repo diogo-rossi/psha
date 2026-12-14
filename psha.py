@@ -477,9 +477,9 @@ with col1:
     fig1.update_yaxes(range=[Ncmin, Ncmax])
     texto1 = (
         f"log(Nc) = {a:0.1f} - {b:0.1f} m<br>"
-        f"m ≥ {Minf} → Nc = {GR(Minf):0.4g} eventos / ano<br>"
-        f"m ≥ {Msup} → Nc = {GR(Msup):0.4g} eventos / ano<br>"
-        f"m = {M} ± {dM/2} → N = {N(M):0.4g} eventos / ano<br>"
+        f"m ≥ {Minf:g} → Nc = {GR(Minf):0.4g} eventos / ano<br>"
+        f"m ≥ {Msup:g} → Nc = {GR(Msup):0.4g} eventos / ano<br>"
+        f"m = {M:g} ± {dM/2} → N = {N(M):0.4g} eventos / ano<br>"
     )
     add_text(fig1, texto1)
     fig1.update_layout(title=dict(text="Gutenberg-Richter", x=0.5, xanchor="center"), height=350)
@@ -644,5 +644,9 @@ print()
 print("Unidade: eventos/ano")
 print()
 print(df_AFEs)
+print()
+print("AFE =", AFEs[:, :, idxA].sum(), "eventos / ano")
+print()
+print("Tempo de retorno =", 1/AFEs[:, :, idxA].sum(), "anos")
 print()
 print_sep()
