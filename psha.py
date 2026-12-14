@@ -377,6 +377,7 @@ with sec5:
             C1, C2, C3, C4, C5, C6, C7 = tabela.loc[freq][["C1", "C2", "C3", "C4", "C5", "C6", "C7"]]
             sigma = sigma_toro
             f = carregar_sigma(regiao, mag).loc[freq]
+            # sigma = lambda Mw, Rjb, f: np.full_like(Mw, 0.76, dtype=float)
         else:
             c0, c1, c2, c3, c4, sigma_total = tabela.loc[freq][["c0", "c1", "c2", "c3", "c4", "sigma_total"]]
             sigma = lambda Mw, Rjb, f: np.full_like(Mw, sigma_total * ln(10), dtype=float)  # nesta fonte, o sigma esta em log10: precisa converter para ln
@@ -389,7 +390,7 @@ with sec5:
 
 m = np.arange(Mwmin, Mwmax + dM, dM)
 r = np.geomspace(max(Rmin, 0.1), Rmax, num=int(nR))
-# r = np.sqrt(np.array([2, 3, 4]) ** 2 + 3**2)
+# r = np.array([0, 2, 3, 5, 8, 12, 20, 30, 50, 70, 100, 150.0])
 acc = np.arange(AccMin, AccMax + dAcc, dAcc)
 gmpe = toro_et_al_1997 if fonte == fonte1 else atkinson2015
 
