@@ -550,7 +550,7 @@ with col2:
     afeA = AFEs[:, :, idxA].sum()
     fig4 = Figure(
         [
-            Scatter(x=acc, y=afe),
+            Scatter(x=acc, y=afe, mode="lines+markers"),
             Scatter(x=[A, A], y=[afe.min(), afeA], mode="lines", line=dict(color="black", width=1.5)),
             Scatter(x=[acc.min(), A], y=[afeA, afeA], mode="lines", line=dict(color="black", width=1.5)),
         ]
