@@ -24,9 +24,22 @@ frequência anual de excedência (AFE) em função da aceleração.
 
 ## Como rodar
 
+Instalar dependências
+
 ```bash
 pip install -r requirements.txt
-streamlit run app.py
+```
+
+Rodar com streamlit
+
+```
+streamlit run psha.py
+```
+
+ou rodar diretamente
+
+```
+python psha.py
 ```
 
 ## On line
