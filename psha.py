@@ -644,6 +644,7 @@ print_center(f"Frequencias anuais de excedencia de aceleracao ≥ {A:g}g, para c
 print()
 print("Unidade: eventos/ano")
 print()
+df_AFEs['Total'] = df_AFEs.sum(axis=1, numeric_only=True)
 print(df_AFEs)
 print()
 print("AFE =", AFEs[:, :, idxA].sum(), "eventos / ano")
