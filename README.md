@@ -44,7 +44,7 @@ python psha.py
 
 ou acessar on line:
 
-https://simple-psha.streamlit.app/
+https://simplepsha.streamlit.app/
 
 ## Estrutura
 
