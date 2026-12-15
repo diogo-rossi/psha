@@ -454,8 +454,8 @@ AFEs = lambdas * Pexcedence
 ############# FIGURAS #########################################################################
 
 col1, col2, col3, col4, col5 = st.columns([1, 1, 1, 0.4, 1])
-M = number(col1.selectbox("Magnitude - M", list(mi), index=len(mi) // 2, format_func=lambda x: f"{x:0.2f}"))
-R = number(col2.selectbox("Distância - R (km)", list(ri), index=len(ri) // 2, format_func=lambda x: f"{x:0.2f}"))
+M = number(col1.selectbox("Magnitude - M", list(mi), index=len(mi) // 2, format_func=lambda x: f"{x:0.2f} - [{x-dM/2:0.2f} - {x+dM/2:0.2f}]"))
+R = number(col2.selectbox("Distância - R (km)", list(ri), index=len(ri) // 2, format_func=lambda x: f"{x:0.2f} - [{rint[list(ri).index(x)]:0.4f} - {rext[list(ri).index(x)]:0.4f}]"))
 A = col3.selectbox("Aceleração - A (g)", list(acc), index=len(acc) // 2, format_func=lambda x: f"{x:0.2f}")
 
 idxM = list(mi).index(M)
